@@ -1,0 +1,15 @@
+{
+  "appName": "लेबर कनेक्टर",
+  "worker": "मजदूर",
+  "contractor": "ठेकेदार",
+  "loginAs": "लॉगिन करें",
+  "findJobs": "काम खोजें",
+  "postJobs": "नौकरी पोस्ट करें",
+  "apply": "मुझे यह काम चाहिए",
+  "dailyWage": "दैनिक वेतन",
+  "location": "स्थान",
+  "hours": "घंटे",
+  "description": "विवरण",
+  "hourlyWage": "घंटे का वेतन",
+  "noJobsFound": "कोई काम नहीं मिला"
+}

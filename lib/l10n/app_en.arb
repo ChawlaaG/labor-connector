@@ -1,0 +1,15 @@
+{
+  "appName": "Labor Connector",
+  "worker": "Worker",
+  "contractor": "Contractor",
+  "loginAs": "Login As",
+  "findJobs": "Find Jobs",
+  "postJobs": "Post Jobs",
+  "apply": "I want this job",
+  "dailyWage": "Daily Wage",
+  "location": "Location",
+  "hours": "Hours",
+  "description": "Description",
+  "hourlyWage": "Hourly Wage",
+  "noJobsFound": "No jobs found"
+}
